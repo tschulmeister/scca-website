@@ -1,5 +1,12 @@
 [
   {
+    "id": "google-group-retired-1796258123726",
+    "title": "Retirement of the SCCA Google Group",
+    "date": "2 December 2026",
+    "tags": ["Board", "Communications"],
+    "contentPath": "2026/12/02/google-group-retired-1796258123726.htm"
+  },
+  {
     "id": "light-post-install-section-1-nov-2026",
     "title": "Light pole replacement is underway in Section 2",
     "date": "17 November 2026",
@@ -37,7 +44,12 @@
     "id": "annual-meeting-thank-you-2026",
     "title": "Thank You for Attending the 2026 SCCA Annual Membership Meeting",
     "date": "21 October 2026",
-    "tags": ["Membership", "Meetings", "Board", "Community"],
+    "tags": [
+      "Membership",
+      "Meetings",
+      "Board",
+      "Community"
+    ],
     "contentPath": "2026/10/21/annual-meeting-thank-you-2026.htm"
   },
   {
