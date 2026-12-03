@@ -1182,7 +1182,7 @@
 			</h3>
 
 			<ul
-				class="mt-8 grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-3 text-center"
+				class="mt-8 grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2 text-center"
 			>
 				<li>
 					The <a
@@ -1191,13 +1191,6 @@
 						>Anne Arundel County Website</a
 					> has a wealth of helpful information about SCBDs and all residents
 					are encouraged to review.
-				</li>
-				<li>
-					As always, the SCCA board is available to field questions
-					through email, in-person, on the phone, or via the <a
-						href="https://groups.google.com/u/1/g/shipleys-choice-community-association"
-						class="app-link">Google Group</a
-					> for SCCA residents.
 				</li>
 				<li>
 					<strong

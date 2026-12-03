@@ -134,17 +134,4 @@
             review, please contact the Board directly.
         </p>
     </div>
-
-    <div class="rounded-3xl border border-slate-200 bg-slate-50 p-8 shadow-sm">
-        <h2 class="text-2xl font-bold text-slate-900 mb-4">Share your voice</h2>
-        <p class="text-slate-700 mb-4">
-            Residents can openly discuss community matters with our board of
-            volunteers on Google Groups.
-        </p>
-        <a
-            href="https://groups.google.com/u/1/g/shipleys-choice-community-association"
-            class="inline-flex items-center gap-2 font-semibold text-blue-600 hover:text-blue-700"
-            >Join today &rarr;</a
-        >
-    </div>
 </section>
