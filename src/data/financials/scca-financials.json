@@ -300,16 +300,16 @@
     },
     {
       "year": 2026,
-      "as_of_date": "2026-09-19",
-      "treasurer": "Rebecca Blaschak",
+      "as_of_date": "2026-12-06",
+      "treasurer": "Fred Rossmark",
       "is_final": false,
-      "notes": "Interim year-to-date statement as of September 19, 2026. Fiscal year 2026 is currently ongoing and figures are not yet finalized.",
+      "notes": "Interim year-to-date statement as of December 6, 2026. Fiscal year 2026 is currently ongoing and figures are not yet finalized.",
       "balance_summary": {
-        "checking_balance": 2499.57,
-        "playground_deposits": 0.0,
+        "checking_balance": 17885.31,
+        "playground_deposits": 0,
         "remaining_playground_funds": 1464.70,
-        "outstanding_checks": 120.00,
-        "final_balance": 914.87
+        "outstanding_checks": 2763.60,
+        "final_balance": 14177.10
       },
       "expenses": [
         {
@@ -395,8 +395,8 @@
         },
         {
           "payment_year": 2026,
-          "members_paid": 194,
-          "percentage": 69
+          "members_paid": 158,
+          "percentage": 56
         }
       ]
     }
