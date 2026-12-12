@@ -1,5 +1,12 @@
 {
   "organization": "Shipley's Choice Community Association (SCAA)",
+  "total_homes": 283,
+  "historical_dues": [
+    {
+      "payment_year": 2022,
+      "members_paid": 215
+    }
+  ],
   "reports": [
     {
       "year": 2023,
@@ -86,18 +93,10 @@
         "budgeted": 18550.00,
         "difference": -958.50
       },
-      "dues_statistics": [
-        {
-          "payment_year": 2022,
-          "members_paid": 215,
-          "percentage": 76
-        },
-        {
-          "payment_year": 2023,
-          "members_paid": 210,
-          "percentage": 74
-        }
-      ]
+      "dues_statistic": {
+        "payment_year": 2023,
+        "members_paid": 210
+      }
     },
     {
       "year": 2024,
@@ -178,23 +177,10 @@
         "budgeted": 17995.00,
         "difference": 1319.59
       },
-      "dues_statistics": [
-        {
-          "payment_year": 2022,
-          "members_paid": 215,
-          "percentage": 76
-        },
-        {
-          "payment_year": 2023,
-          "members_paid": 210,
-          "percentage": 74
-        },
-        {
-          "payment_year": 2024,
-          "members_paid": 205,
-          "percentage": 72
-        }
-      ]
+      "dues_statistic": {
+        "payment_year": 2024,
+        "members_paid": 205
+      }
     },
     {
       "year": 2025,
@@ -275,28 +261,10 @@
         "budgeted": 17995.00,
         "difference": -2900.87
       },
-      "dues_statistics": [
-        {
-          "payment_year": 2022,
-          "members_paid": 215,
-          "percentage": 76
-        },
-        {
-          "payment_year": 2023,
-          "members_paid": 210,
-          "percentage": 74
-        },
-        {
-          "payment_year": 2024,
-          "members_paid": 205,
-          "percentage": 72
-        },
-        {
-          "payment_year": 2025,
-          "members_paid": 196,
-          "percentage": 69
-        }
-      ]
+      "dues_statistic": {
+        "payment_year": 2025,
+        "members_paid": 196
+      }
     },
     {
       "year": 2026,
@@ -372,33 +340,10 @@
         "budgeted": 16550.00,
         "difference": 5304.58
       },
-      "dues_statistics": [
-        {
-          "payment_year": 2022,
-          "members_paid": 215,
-          "percentage": 76
-        },
-        {
-          "payment_year": 2023,
-          "members_paid": 210,
-          "percentage": 74
-        },
-        {
-          "payment_year": 2024,
-          "members_paid": 205,
-          "percentage": 72
-        },
-        {
-          "payment_year": 2025,
-          "members_paid": 196,
-          "percentage": 69
-        },
-        {
-          "payment_year": 2026,
-          "members_paid": 158,
-          "percentage": 56
-        }
-      ]
+      "dues_statistic": {
+        "payment_year": 2026,
+        "members_paid": 158
+      }
     }
   ]
 }

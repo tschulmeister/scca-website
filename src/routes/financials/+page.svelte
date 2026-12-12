@@ -27,6 +27,7 @@
 
     // Sort reports with the most recent year first
     const reports = [...(financialsData.reports || [])].sort((a, b) => b.year - a.year);
+    const totalHomes = financialsData.total_homes ?? 283;
 
     // Selected year state rune, default to latest report
     let selectedYear = $state(reports[0]?.year ?? 2026);
@@ -39,7 +40,24 @@
     let balances = $derived(activeReport?.balance_summary ?? {});
     let expenses = $derived(activeReport?.expenses ?? []);
     let totals = $derived(activeReport?.total_expenses ?? {});
-    let duesStats = $derived(activeReport?.dues_statistics ?? []);
+
+    // Roll up dues statistics from historical_dues and reports up to activeReport.year
+    let duesStats = $derived((() => {
+        const list = [...(financialsData.historical_dues || [])];
+        reports.forEach((r) => {
+            if (r.year <= activeReport.year && r.dues_statistic) {
+                if (!list.some((item) => item.payment_year === r.dues_statistic.payment_year)) {
+                    list.push(r.dues_statistic);
+                }
+            }
+        });
+        return list
+            .sort((a, b) => a.payment_year - b.payment_year)
+            .map((stat) => ({
+                ...stat,
+                percentage: Math.round((stat.members_paid / totalHomes) * 100)
+            }));
+    })());
 
     // Derived playground funds calculation
     let playgroundTotal = $derived(
@@ -122,13 +140,13 @@
         lines.push([]);
 
         // Member Dues Participation
-        if (r.dues_statistics && r.dues_statistics.length > 0) {
+        if (duesStats && duesStats.length > 0) {
             lines.push(["MEMBER DUES COLLECTION HISTORY", "MEMBERS PAID", "TOTAL HOMES", "PARTICIPATION RATE"]);
-            r.dues_statistics.forEach((stat) => {
+            duesStats.forEach((stat) => {
                 lines.push([
                     `${stat.payment_year} Fiscal Year`,
                     stat.members_paid,
-                    283,
+                    totalHomes,
                     `${stat.percentage}%`
                 ]);
             });
@@ -160,7 +178,7 @@
         ]);
 
         reports.forEach((r) => {
-            const latestDues = r.dues_statistics?.[r.dues_statistics.length - 1];
+            const reportDues = duesStats.find(d => d.payment_year === r.year) || duesStats[duesStats.length - 1];
             lines.push([
                 r.year,
                 r.as_of_date,
@@ -169,8 +187,8 @@
                 (r.total_expenses?.actual ?? 0).toFixed(2),
                 (r.total_expenses?.difference ?? 0).toFixed(2),
                 (r.balance_summary?.final_balance ?? 0).toFixed(2),
-                latestDues ? latestDues.members_paid : "N/A",
-                latestDues ? `${latestDues.percentage}%` : "N/A"
+                reportDues ? reportDues.members_paid : "N/A",
+                reportDues ? `${reportDues.percentage}%` : "N/A"
             ]);
         });
 

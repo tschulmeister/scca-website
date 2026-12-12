@@ -58,11 +58,8 @@
         "total_expenses": {
           "$ref": "#/$defs/ExpenseTotal"
         },
-        "dues_statistics": {
-          "type": "array",
-          "items": {
-            "$ref": "#/$defs/DuesStatistic"
-          }
+        "dues_statistic": {
+          "$ref": "#/$defs/DuesStatistic"
         }
       },
       "required": [
@@ -72,7 +69,7 @@
         "balance_summary",
         "expenses",
         "total_expenses",
-        "dues_statistics"
+        "dues_statistic"
       ],
       "additionalProperties": false
     },
@@ -170,16 +167,11 @@
         "members_paid": {
           "type": "integer",
           "description": "Number of households/members who paid dues"
-        },
-        "percentage": {
-          "type": "integer",
-          "description": "Percentage participation rate of dues paid"
         }
       },
       "required": [
         "payment_year",
-        "members_paid",
-        "percentage"
+        "members_paid"
       ],
       "additionalProperties": false
     }
